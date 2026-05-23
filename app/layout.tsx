@@ -26,8 +26,7 @@ const description =
   "Ruby Gems and Jewellery Works is a wholesale manufacturer of BIS-hallmarked gold jewellery — necklaces, bangles, rings, chains, bridal sets and more — crafted by master goldsmiths for retailers and wholesalers.";
 
 export const metadata: Metadata = {
-  // TODO: replace with the live domain when available.
-  metadataBase: new URL("https://rubygemsjewellery.example"),
+  metadataBase: new URL("https://www.rubygjw.in"),
   title: {
     default: `${site.name} — ${site.tagline}`,
     template: `%s · ${site.shortName}`,
