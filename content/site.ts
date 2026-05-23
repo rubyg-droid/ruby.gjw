@@ -14,13 +14,13 @@ export const site = {
   name: "Ruby Gems and Jewellery Works",
   shortName: "Ruby Gems & Jewellery Works",
   legalName: "Ruby Gems and Jewellery Works",
-  foundedYear: 1998, // TODO: confirm the actual founding year
+  foundedYear: 2019,
   tagline: "Wholesale Gold Jewellery Manufacturers",
 
   /* ---- Contact details (TODO: replace every value below) ---- */
   contact: {
-    phoneDisplay: "+91 00000 00000", // TODO
-    phoneHref: "tel:+910000000000", // TODO (digits only, with country code)
+    phoneDisplay: "+91 82173 59179",
+    phoneHref: "tel:+918217359179",
     whatsappNumber: "918217359179",
     whatsappDisplay: "+91 82173 59179",
     email: "enquiries@rubygems.example", // TODO
@@ -84,8 +84,8 @@ export const site = {
       "Every chain, every bangle, every bridal set leaves our workshop hallmarked, weighed transparently, and finished to a standard we would be proud to sign.",
     ],
     founder: {
-      name: "[Founder Name]", // TODO
-      role: "Founder & Master Goldsmith", // TODO
+      name: "Rajesh K",
+      role: "Founder",
       quote:
         "Gold remembers the hand that shaped it. We have never let a piece leave this workshop that we would not be proud to call our own.",
     },

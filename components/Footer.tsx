@@ -1,6 +1,7 @@
 import Link from "next/link";
+import Image from "next/image";
 import { site } from "@/content/site";
-import { Gem, Instagram, WhatsApp, Facebook, MapPin, Phone, Mail } from "./icons";
+import { Instagram, WhatsApp, Facebook, MapPin, Phone, Mail } from "./icons";
 
 /* ============================================================
    Footer — dark, with brand, navigation, collections and
@@ -35,9 +36,13 @@ export default function Footer() {
         {/* Brand */}
         <div className="lg:col-span-4">
           <div className="flex items-center gap-3">
-            <span className="flex h-11 w-11 items-center justify-center border border-gold/40">
-              <Gem className="h-5 w-5 text-gold" />
-            </span>
+            <Image
+              src="/logo.svg"
+              alt=""
+              width={394}
+              height={380}
+              className="h-11 w-auto"
+            />
             <span className="leading-tight">
               <span className="block font-serif text-2xl">Ruby Gems</span>
               <span className="block text-[0.58rem] font-medium uppercase tracking-[0.32em] text-gold">

@@ -1,10 +1,11 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { site } from "@/content/site";
-import { Gem, Menu, Close, Phone, WhatsApp, Mail } from "./icons";
+import { Menu, Close, Phone, WhatsApp, Mail } from "./icons";
 
 /* ============================================================
    Navbar — fixed, transparent over the (dark) hero, turning to
@@ -56,13 +57,14 @@ export default function Navbar() {
           className="flex items-center gap-3"
           aria-label={`${site.shortName} — home`}
         >
-          <span
-            className={`flex h-10 w-10 shrink-0 items-center justify-center border transition-colors duration-500 ${
-              dark ? "border-gold/40" : "border-gold-pale/40"
-            }`}
-          >
-            <Gem className="h-5 w-5 text-gold" />
-          </span>
+          <Image
+            src="/logo.svg"
+            alt=""
+            width={394}
+            height={380}
+            priority
+            className="h-10 w-auto shrink-0"
+          />
           <span className="leading-none">
             <span
               className={`block font-serif text-xl tracking-tight transition-colors duration-500 ${
@@ -134,9 +136,13 @@ export default function Navbar() {
 
         <div className="container-luxe relative flex h-20 items-center justify-between">
           <span className="flex items-center gap-3">
-            <span className="flex h-10 w-10 items-center justify-center border border-gold/40">
-              <Gem className="h-5 w-5 text-gold" />
-            </span>
+            <Image
+              src="/logo.svg"
+              alt=""
+              width={394}
+              height={380}
+              className="h-10 w-auto"
+            />
             <span className="font-serif text-xl text-cream">Ruby Gems</span>
           </span>
           <button
