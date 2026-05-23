@@ -54,7 +54,7 @@ export default function Navbar() {
         {/* Wordmark */}
         <Link
           href="/"
-          className="flex items-center gap-3"
+          className="flex items-center gap-4"
           aria-label={`${site.shortName} — home`}
         >
           <Image
@@ -63,17 +63,17 @@ export default function Navbar() {
             width={394}
             height={380}
             priority
-            className="h-10 w-auto shrink-0"
+            className="h-14 w-auto shrink-0"
           />
           <span className="leading-none">
             <span
-              className={`block font-serif text-xl tracking-tight transition-colors duration-500 ${
+              className={`block font-serif text-2xl tracking-tight transition-colors duration-500 ${
                 dark ? "text-ink" : "text-cream"
               }`}
             >
-              Ruby Gems
+              Ruby Gems &amp;
             </span>
-            <span className="mt-1 block text-[0.55rem] font-medium uppercase tracking-[0.32em] text-gold">
+            <span className="mt-1.5 block text-[0.72rem] font-medium uppercase tracking-[0.3em] text-gold">
               Jewellery Works
             </span>
           </span>
@@ -135,15 +135,17 @@ export default function Navbar() {
         />
 
         <div className="container-luxe relative flex h-20 items-center justify-between">
-          <span className="flex items-center gap-3">
+          <span className="flex items-center gap-4">
             <Image
               src="/logo.svg"
               alt=""
               width={394}
               height={380}
-              className="h-10 w-auto"
+              className="h-14 w-auto"
             />
-            <span className="font-serif text-xl text-cream">Ruby Gems</span>
+            <span className="font-serif text-2xl text-cream">
+              Ruby Gems &amp;
+            </span>
           </span>
           <button
             type="button"

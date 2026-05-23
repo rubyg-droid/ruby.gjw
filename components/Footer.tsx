@@ -35,17 +35,17 @@ export default function Footer() {
       <div className="container-luxe grid gap-12 py-20 md:grid-cols-2 lg:grid-cols-12">
         {/* Brand */}
         <div className="lg:col-span-4">
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-4">
             <Image
               src="/logo.svg"
               alt=""
               width={394}
               height={380}
-              className="h-11 w-auto"
+              className="h-16 w-auto"
             />
             <span className="leading-tight">
-              <span className="block font-serif text-2xl">Ruby Gems</span>
-              <span className="block text-[0.58rem] font-medium uppercase tracking-[0.32em] text-gold">
+              <span className="block font-serif text-3xl">Ruby Gems &amp;</span>
+              <span className="mt-1 block text-xs font-medium uppercase tracking-[0.3em] text-gold">
                 Jewellery Works
               </span>
             </span>
