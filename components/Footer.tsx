@@ -149,8 +149,8 @@ export default function Footer() {
           <p>
             © {year} {site.legalName}. All rights reserved.
           </p>
-          <p className="tracking-[0.18em] uppercase">
-            BIS-Hallmarked Gold Jewellery Manufacturers
+          <p className="tracking-[0.14em] uppercase">
+            GSTIN: {site.contact.gst} · BIS-Hallmarked Gold Jewellery Manufacturers
           </p>
         </div>
       </div>

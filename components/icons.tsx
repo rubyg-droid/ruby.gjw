@@ -118,6 +118,18 @@ export function Clock({ className }: IconProps) {
   );
 }
 
+export function Receipt({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true">
+      <g {...stroke}>
+        <path d="M6 3h12v18l-2-1.3-2 1.3-2-1.3-2 1.3-2-1.3L6 21Z" />
+        <path d="M9 8h6" />
+        <path d="M9 12h6" />
+      </g>
+    </svg>
+  );
+}
+
 /* ---- Social ---- */
 export function WhatsApp({ className }: IconProps) {
   return (

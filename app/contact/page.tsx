@@ -9,6 +9,7 @@ import {
   Mail,
   MapPin,
   Clock,
+  Receipt,
   WhatsApp,
   Instagram,
   Facebook,
@@ -25,7 +26,7 @@ export default function ContactPage() {
   const details = [
     {
       Icon: Phone,
-      label: "Telephone",
+      label: "Phone",
       value: site.contact.phoneDisplay,
       href: site.contact.phoneHref,
     },
@@ -44,6 +45,11 @@ export default function ContactPage() {
       Icon: Clock,
       label: "Trade Hours",
       value: site.contact.hours,
+    },
+    {
+      Icon: Receipt,
+      label: "GSTIN",
+      value: site.contact.gst,
     },
   ];
 

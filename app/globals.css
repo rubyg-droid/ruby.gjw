@@ -43,6 +43,9 @@
   }
 
   html {
+    /* Larger base type across the whole site (16px → 18px).
+       Everything is rem-based, so text and spacing scale together. */
+    font-size: 112.5%;
     scroll-behavior: smooth;
     scroll-padding-top: 6rem;
   }
@@ -97,7 +100,9 @@
 @layer components {
   .container-luxe {
     width: 100%;
-    max-width: 78rem;
+    /* 69.33rem keeps the desktop content column at its original ~1248px
+       width after the base-font bump above, so only type/spacing grow. */
+    max-width: 69.33rem;
     margin-inline: auto;
     padding-inline: 1.5rem;
   }
@@ -154,6 +159,9 @@
 
   /* ---- Buttons — rounded, cushioned, softly shadowed ---- */
   .btn {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -170,6 +178,25 @@
       color 0.45s var(--ease-soft), border-color 0.45s var(--ease-soft),
       transform 0.45s var(--ease-soft), box-shadow 0.45s var(--ease-soft);
     cursor: pointer;
+  }
+  /* Gold light sweeps across the button on hover */
+  .btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(
+      110deg,
+      transparent 35%,
+      rgba(255, 255, 255, 0.35) 50%,
+      transparent 65%
+    );
+    transform: translateX(-130%);
+    transition: transform 0.75s var(--ease-soft);
+  }
+  .btn:hover::before {
+    transform: translateX(130%);
   }
   .btn:hover {
     transform: translateY(-3px);

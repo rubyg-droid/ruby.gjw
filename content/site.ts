@@ -23,20 +23,22 @@ export const site = {
     phoneHref: "tel:+918217359179",
     whatsappNumber: "918217359179",
     whatsappDisplay: "+91 82173 59179",
-    email: "enquiries@rubygems.example", // TODO
+    email: "info@rubygjw.in",
     addressLines: [
       "No. 26/30, 5th Cross, Doddabasavanapura",
       "K.R. Puram, Bengaluru — 560049",
       "Karnataka, India",
     ],
     hours: "Mon – Sat · 10:30 am – 7:30 pm",
+    gst: "29AJRPR8444H1ZC",
     instagramHandle: "rubygjw", // TODO
     instagramUrl: "https://instagram.com/rubygjw", // TODO
     facebookUrl: "https://facebook.com/", // TODO
-    /* Google Maps embed — uses the no-API-key "output=embed" form.
-       TODO: replace the q= value with the real business address. */
+    /* Google Maps — pin at the workshop's exact coordinates, using
+       the no-API-key "output=embed" form.
+       Shareable link: https://maps.app.goo.gl/ySdqB1emuhaJ6A8Z6 */
     mapEmbedSrc:
-      "https://www.google.com/maps?q=No+26%2F30+5th+Cross+Doddabasavanapura+K.R.+Puram+Bengaluru+560049&z=16&output=embed",
+      "https://www.google.com/maps?q=13.014061,77.714061&z=16&output=embed",
   },
 
   /*  Enquiry-form delivery endpoint.
@@ -71,9 +73,9 @@ export const site = {
   /* ---- Headline stats (TODO: confirm every figure) ---- */
   stats: [
     { value: "25", suffix: "+", label: "Years of craftsmanship" }, // TODO
-    { value: "500", suffix: "+", label: "Designs in our archive" }, // TODO
+    { value: "10,000", suffix: "+", label: "Designs in our archive" },
     { value: "200", suffix: "+", label: "Retail partners served" }, // TODO
-    { value: "40", suffix: "+", label: "In-house goldsmiths" }, // TODO
+    { value: "100", suffix: "+", label: "In-house goldsmiths" },
   ],
 
   /* ---- About page ---- */
@@ -232,7 +234,7 @@ export const site = {
       text: "Production planning built for the trade — your festival and wedding-season orders arrive on time.",
     },
     {
-      title: "An Archive of 500+ Designs",
+      title: "An Archive of 10,000+ Designs",
       text: "A deep, evolving design library — traditional, temple and contemporary — ready to manufacture.",
     },
     {
